@@ -1,0 +1,65 @@
+# ── Secrets ──────────────────────────────────────────────────────────────────
+.env
+*.env
+.env.*
+!.env.example
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.mypy_cache/
+.pyright/
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+
+# ── Flutter / Dart ────────────────────────────────────────────────────────────
+musicapp/.dart_tool/
+musicapp/build/
+musicapp/.flutter-plugins
+musicapp/.flutter-plugins-dependencies
+musicapp/pubspec.lock
+musicapp/.packages
+musicapp/android/.gradle/
+musicapp/android/local.properties
+musicapp/android/app/debug.keystore
+musicapp/ios/Pods/
+musicapp/ios/.symlinks/
+musicapp/ios/Flutter/App.framework
+musicapp/ios/Flutter/Flutter.framework
+musicapp/ios/Flutter/Generated.xcconfig
+musicapp/ios/Flutter/flutter_export_environment.sh
+musicapp/macos/Pods/
+musicapp/windows/flutter/ephemeral/
+musicapp/linux/flutter/ephemeral/
+*.g.dart
+*.freezed.dart
+
+# ── Debug logs ────────────────────────────────────────────────────────────────
+*.log
+debug_*.txt
+resonance_debug_*.txt
+
+# ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ─────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
