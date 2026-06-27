@@ -1,0 +1,87 @@
+name: resonance
+description: Your music, your way.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.8.1
+
+  # Audio
+  just_audio: ^0.9.45
+  just_audio_background: ^0.0.1-beta.15
+  audio_service: ^0.18.16
+  audio_session: ^0.1.21
+
+  # Networking
+  dio: ^5.8.0+1
+
+  # Backend
+  supabase_flutter: ^2.9.0
+
+  # Local storage
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.5
+  path_provider: ^2.1.5
+
+  # Images
+  cached_network_image: ^3.4.1
+  flutter_cache_manager: ^3.4.1
+  palette_generator: ^0.3.3+3
+  image_picker: ^1.1.2
+
+  # UI
+  shimmer: ^3.0.0
+  flutter_svg: ^2.0.17
+
+  # Utilities
+  rxdart: ^0.28.0
+  intl: ^0.19.0
+  connectivity_plus: ^6.1.3
+  permission_handler: ^11.4.0
+  url_launcher: ^6.3.1
+  share_plus: ^10.1.4
+
+  # Desktop (Windows/macOS/Linux) system tray
+  tray_manager: ^0.2.3
+  window_manager: ^0.3.9
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.13
+  riverpod_generator: ^2.4.0
+  hive_generator: ^2.0.1
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon.png"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/app_icon.png"
+    background_color: "#0A0A0F"
+    theme_color: "#FF2D55"
+  windows:
+    generate: true
+    image_path: "assets/app_icon.png"
+    icon_size: 256
