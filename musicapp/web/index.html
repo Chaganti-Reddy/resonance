@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+
+  <!-- SEO -->
+  <title>Resonance — Music Streaming</title>
+  <meta name="description" content="Stream your favorite music with Resonance. Discover new artists, create playlists, and enjoy high-quality audio.">
+  <meta name="keywords" content="music streaming, playlists, discover music, audio quality">
+  <meta name="author" content="Resonance">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Resonance — Music Streaming">
+  <meta property="og:description" content="Stream your favorite music. Discover new artists, create playlists, and enjoy high-quality audio.">
+  <meta property="og:image" content="icons/Icon-512.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Resonance — Music Streaming">
+  <meta name="twitter:description" content="Stream your favorite music. Discover new artists and create playlists.">
+  <meta name="twitter:image" content="icons/Icon-512.png">
+
+  <!-- Theme color for browser chrome -->
+  <meta name="theme-color" content="#0A0A0F">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/Icon-192.png"/>
+  <link rel="apple-touch-icon" href="icons/Icon-192.png"/>
+
+  <!-- NO manifest link = no PWA install prompt -->
+  <!-- NO mobile-web-app-capable = stays in browser, not fullscreen -->
+</head>
+<body>
+  <script>
+    window.PasskeyAuthenticator = {
+      init: function() {},
+      isSupported: function() { return false; },
+      register: function() { return Promise.reject('Passkeys not supported'); },
+      authenticate: function() { return Promise.reject('Passkeys not supported'); }
+    };
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
