@@ -1,0 +1,12 @@
+{
+  "pythonVersion": "3.11",
+  "include": ["."],
+  "extraPaths": ["."],
+  "reportMissingModuleSource": "none",
+  "reportUnknownVariableType": "none",
+  "reportUnknownArgumentType": "none",
+  "reportUnknownMemberType": "none",
+  "reportArgumentType": "none",
+  "reportReturnType": "none",
+  "reportGeneralTypeIssues": "none"
+}
